@@ -47,7 +47,7 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, onAnswer }: Qu
 
   return (
     <div className="min-h-screen flex items-center justify-center p-4">
-      <Card className="glass-effect border-2 border-primary/20 p-6 md:p-8 max-w-3xl w-full animate-slide-up">
+      <Card className="glass-effect border-2 p-6 md:p-8 max-w-3xl w-full animate-slide-up">
         <div className="space-y-6">
           <div className="flex items-center justify-between mb-4">
             
@@ -82,13 +82,13 @@ const QuestionCard = ({ question, questionNumber, totalQuestions, onAnswer }: Qu
           
           {showFeedback && selectedAnswer === question.correctAnswer && (
             <div className="text-center p-4 bg-success-light rounded-lg animate-scale-in">
-              <p className="text-lg font-semibold text-success">Correct! Well done! </p>
+              <p className="text-lg font-semibold ">Correct! Well done! </p>
             </div>
           )}
           
           {showFeedback && selectedAnswer !== question.correctAnswer && (
             <div className="text-center p-4 bg-error-light rounded-lg animate-scale-in">
-              <p className="text-lg font-semibold text-error">Not quite right</p>
+              <p className="text-lg font-semibold ">Not quite right</p>
             </div>
           )}
         </div>

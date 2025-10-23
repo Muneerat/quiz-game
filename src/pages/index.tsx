@@ -1,5 +1,5 @@
 import QuestionCard from "@/components/questionCard";
-import ResultsScreen from "@/components/resulyScreen";
+import ResultsScreen from "@/components/resultScreen";
 import WelcomePage from "@/components/welcomePage";
 import { quizQuestions } from "@/data/quizdata";
 import { useState } from "react";
