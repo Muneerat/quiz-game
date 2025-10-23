@@ -38,20 +38,20 @@ const ResultsScreen = ({ score, totalQuestions, onRestart }: ResultsScreenProps)
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 py-6">
-            <div className="flex flex-col items-center space-y-2 p-4 rounded-lg bg-muted/50">
-              <Target className="w-8 h-8 text-primary" />
+            <div className="flex flex-col items-center space-y-2 p-4 rounded-lg ">
+              <Target className="w-8 h-8 " />
               <span className="text-2xl font-bold">{score}</span>
               <span className="text-sm text-muted-foreground">Correct Answers</span>
             </div>
             
-            <div className="flex flex-col items-center space-y-2 p-4 rounded-lg bg-muted/50">
-              <Award className="w-8 h-8 text-secondary" />
+            <div className="flex flex-col items-center space-y-2 p-4 rounded-lg ">
+              <Award className="w-8 h-8 " />
               <span className="text-2xl font-bold">{totalQuestions - score}</span>
               <span className="text-sm text-muted-foreground">Incorrect</span>
             </div>
             
-            <div className="flex flex-col items-center space-y-2 p-4 rounded-lg bg-muted/50">
-              <Trophy className="w-8 h-8 text-accent" />
+            <div className="flex flex-col items-center space-y-2 p-4 rounded-lg">
+              <Trophy className="w-8 h-8 " />
               <span className="text-2xl font-bold">{totalQuestions}</span>
               <span className="text-sm text-muted-foreground">Total Questions</span>
             </div>

@@ -1,7 +1,3 @@
-// import { Button } from "@/components/ui/button";
-// import { Card } from "@/components/ui/card";
-// import { Trophy, Brain, Zap } from "lucide-react";
-
 import { Button } from "./ui/button";
 
 interface StartScreenProps {
